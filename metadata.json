@@ -1,0 +1,5 @@
+{
+  "name": "Neon Tic-Tac-Toe",
+  "description": "A modern, visually striking Tic-Tac-Toe game for two players featuring a neon aesthetic, score tracking, and fluid animations.",
+  "requestFramePermissions": []
+}
